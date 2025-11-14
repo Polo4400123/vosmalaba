@@ -1,0 +1,42 @@
+.navbar-brand {
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    height: 40px; /* Регулюйте висоту за потребою */
+    width: auto;
+    margin-right: 10px;
+}
+
+.sidebar {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.content {
+    padding: 20px;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 20px 0;
+}
+
+/* Додаткові стилі для адаптивності */
+@media (max-width: 768px) {
+    .sidebar {
+        margin-top: 20px;
+    }
+    
+    .navbar-nav {
+        text-align: center;
+    }
+    
+    .logo-img {
+        height: 30px; /* Менша висота для мобільних пристроїв */
+    }
+}
