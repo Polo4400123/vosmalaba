@@ -4,37 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Лабораторна робота №8</title>
-    <!-- Підключення Bootstrap CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
-    <!-- Підключення власних стилів -->
     <link href="css/style.css" rel="stylesheet">
-    <!-- Підключення Font Awesome для іконок -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Верхня частина сторінки з навігацією -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
         <div class="container">
             <a class="navbar-brand" href="#">
                 <img src="image/logo.png" alt="Логотип" class="logo-img">
                 Лабораторна робота №8
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-expanded="false" aria-label="Перемикач навігації">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                        <a class="nav-link active" href="#"><i class="fas fa-home me-1"></i>Головна</a>
+                        <a class="nav-link active" href="#" aria-current="page"><i class="fas fa-home me-1" aria-hidden="true"></i>Головна</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#"><i class="fas fa-info-circle me-1"></i>Про нас</a>
+                        <a class="nav-link" href="#"><i class="fas fa-info-circle me-1" aria-hidden="true"></i>Про нас</a>
                     </li>
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
-                            <i class="fas fa-th me-1"></i>Послуги
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="fas fa-th me-1" aria-hidden="true"></i>Послуги
                         </a>
-                        <ul class="dropdown-menu">
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
                             <li><a class="dropdown-item" href="#">Веб-розробка</a></li>
                             <li><a class="dropdown-item" href="#">Дизайн</a></li>
                             <li><hr class="dropdown-divider"></li>
@@ -42,47 +38,43 @@
                         </ul>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#"><i class="fas fa-envelope me-1"></i>Контакти</a>
+                        <a class="nav-link" href="#"><i class="fas fa-envelope me-1" aria-hidden="true"></i>Контакти</a>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <!-- Основний контент -->
-    <div class="container mt-4">
+    <main class="container mt-4">
         <div class="row">
-            <!-- Ліва колонка -->
             <div class="col-md-3">
                 <div class="sidebar">
-                    <h5>Бокова панель</h5>
+                    <h2>Бокова панель</h2>
                     <ul class="nav flex-column">
                         <li class="nav-item">
-                            <a class="nav-link" href="#"><i class="fas fa-chart-bar me-2"></i>Статистика</a>
+                            <a class="nav-link" href="#"><i class="fas fa-chart-bar me-2" aria-hidden="true"></i>Статистика</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#"><i class="fas fa-cog me-2"></i>Налаштування</a>
+                            <a class="nav-link" href="#"><i class="fas fa-cog me-2" aria-hidden="true"></i>Налаштування</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#"><i class="fas fa-users me-2"></i>Користувачі</a>
+                            <a class="nav-link" href="#"><i class="fas fa-users me-2" aria-hidden="true"></i>Користувачі</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#"><i class="fas fa-file-alt me-2"></i>Звіти</a>
+                            <a class="nav-link" href="#"><i class="fas fa-file-alt me-2" aria-hidden="true"></i>Звіти</a>
                         </li>
                     </ul>
                 </div>
             </div>
             
-            <!-- Центральна колонка -->
             <div class="col-md-9">
                 <div class="content">
-                    <h2>Центральна частина сторінки</h2>
+                    <h1>Центральна частина сторінки</h1>
                     <p>Це демонстрація використання Bootstrap для створення адаптивної веб-сторінки.</p>
                     
-                    <!-- Форма -->
                     <div class="card mt-4">
                         <div class="card-header">
-                            <h5>Форма зворотного зв'язку</h5>
+                            <h2>Форма зворотного зв'язку</h2>
                         </div>
                         <div class="card-body">
                             <form>
@@ -111,15 +103,14 @@
                                     <input type="checkbox" class="form-check-input" id="agree">
                                     <label class="form-check-label" for="agree">Погоджуюсь з умовами</label>
                                 </div>
-                                <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane me-2"></i>Надіслати</button>
-                                <button type="reset" class="btn btn-secondary ms-2"><i class="fas fa-redo me-2"></i>Очистити</button>
+                                <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane me-2" aria-hidden="true"></i>Надіслати</button>
+                                <button type="reset" class="btn btn-secondary ms-2"><i class="fas fa-redo me-2" aria-hidden="true"></i>Очистити</button>
                             </form>
                         </div>
                     </div>
-                    
-                    <!-- Кнопки різних стилів -->
+
                     <div class="mt-4">
-                        <h5>Різні стилі кнопок</h5>
+                        <h2>Різні стилі кнопок</h2>
                         <button type="button" class="btn btn-primary">Primary</button>
                         <button type="button" class="btn btn-secondary">Secondary</button>
                         <button type="button" class="btn btn-success">Success</button>
@@ -132,26 +123,27 @@
                 </div>
             </div>
         </div>
-    </div>
+    </main>
 
-    <!-- Нижня частина сторінки -->
     <footer class="bg-dark text-light text-center">
         <div class="container">
             <div class="row">
                 <div class="col-md-4">
-                    <h5>Контактна інформація</h5>
-                    <p><i class="fas fa-map-marker-alt me-2"></i>Львів, Україна</p>
-                    <p><i class="fas fa-phone me-2"></i>+380934899467</p>
+                    <h3>Контактна інформація</h3>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt me-2" aria-hidden="true"></i>Львів, Україна</p>
+                        <p><i class="fas fa-phone me-2" aria-hidden="true"></i>+380934899467</p>
+                    </address>
                 </div>
                 <div class="col-md-4">
-                    <h5>Соціальні мережі</h5>
-                    <a href="#" class="text-light me-3"><i class="fab fa-facebook fa-2x"></i></a>
-                    <a href="#" class="text-light me-3"><i class="fab fa-twitter fa-2x"></i></a>
-                    <a href="#" class="text-light me-3"><i class="fab fa-instagram fa-2x"></i></a>
-                    <a href="#" class="text-light"><i class="fab fa-linkedin fa-2x"></i></a>
+                    <h3>Соціальні мережі</h3>
+                    <a href="#" class="text-light me-3" aria-label="Facebook"><i class="fab fa-facebook fa-2x" aria-hidden="true"></i></a>
+                    <a href="#" class="text-light me-3" aria-label="Twitter"><i class="fab fa-twitter fa-2x" aria-hidden="true"></i></a>
+                    <a href="#" class="text-light me-3" aria-label="Instagram"><i class="fab fa-instagram fa-2x" aria-hidden="true"></i></a>
+                    <a href="#" class="text-light" aria-label="LinkedIn"><i class="fab fa-linkedin fa-2x" aria-hidden="true"></i></a>
                 </div>
                 <div class="col-md-4">
-                    <h5>Про нас</h5>
+                    <h3>Про нас</h3>
                     <p>Лабораторна робота</p>
                 </div>
             </div>
@@ -159,7 +151,6 @@
         </div>
     </footer>
 
-    <!-- Підключення Bootstrap JavaScript -->
     <script src="js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
